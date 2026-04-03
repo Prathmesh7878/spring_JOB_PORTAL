@@ -1,4 +1,4 @@
-package com.telusko.springbootrest.model;
+package com.springbootrest.model;
 
 import org.springframework.security.core.GrantedAuthority;
 import org.springframework.security.core.authority.SimpleGrantedAuthority;

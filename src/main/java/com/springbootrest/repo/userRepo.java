@@ -1,7 +1,7 @@
-package com.telusko.springbootrest.repo;
+package com.springbootrest.repo;
 
 
-import com.telusko.springbootrest.model.user;
+import com.springbootrest.model.user;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 public interface userRepo extends JpaRepository<user,Integer> {

@@ -1,4 +1,4 @@
-package com.telusko.springbootrest.model;
+package com.springbootrest.model;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.Id;

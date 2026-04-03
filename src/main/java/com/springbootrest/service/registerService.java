@@ -1,8 +1,8 @@
-package com.telusko.springbootrest.service;
+package com.springbootrest.service;
 
 
-import com.telusko.springbootrest.model.user;
-import com.telusko.springbootrest.repo.userRepo;
+import com.springbootrest.model.user;
+import com.springbootrest.repo.userRepo;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder;
 import org.springframework.stereotype.Service;

@@ -1,9 +1,9 @@
-package com.telusko.springbootrest.service;
+package com.springbootrest.service;
 
 
-import com.telusko.springbootrest.model.UserPrincipal;
-import com.telusko.springbootrest.model.user;
-import com.telusko.springbootrest.repo.userRepo;
+import com.springbootrest.model.UserPrincipal;
+import com.springbootrest.model.user;
+import com.springbootrest.repo.userRepo;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.security.core.userdetails.UserDetails;
 import org.springframework.security.core.userdetails.UserDetailsService;
